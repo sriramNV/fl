@@ -12,8 +12,8 @@ class _MyWidgetState extends State<PhoneLogin> {
   final _formKey = GlobalKey<FormState>();
   final _formKey1 = GlobalKey<FormState>();
 
-  TextEditingController _phoneNumberController = TextEditingController();
-  TextEditingController _otpController = TextEditingController();
+  final TextEditingController _phoneNumberController = TextEditingController();
+  final TextEditingController _otpController = TextEditingController();
 
   @override
   Widget build(BuildContext context) {
@@ -47,11 +47,11 @@ class _MyWidgetState extends State<PhoneLogin> {
             width: double.infinity,
             child: ElevatedButton(
               onPressed: () {},
-              child: Text('Send OTP'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: kPrimaryColor,
                 foregroundColor: Colors.white,
               ),
+              child: Text('Send OTP'),
             ),
           ),
         ],
